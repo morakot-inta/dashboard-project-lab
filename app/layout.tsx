@@ -36,7 +36,6 @@ export default function RootLayout({
           disableTransitionOnChange
         >
                 <div className="absolute top-4 right-4">
-        <ModeToggle />
       </div>
           {children}
         </ThemeProvider>

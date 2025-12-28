@@ -11,7 +11,7 @@ export default function DashboardLayout({ children }: Readonly<Props>) {
       <SidePanel />
       </div>
       <div className="m-4">
-        <h1 className="text-4xl font-bold">Welcome back, User!</h1>
+        <h1 className="text-4xl font-bold mb-4">Welcome back, User!</h1>
         {children}
         </div>
     </div>
