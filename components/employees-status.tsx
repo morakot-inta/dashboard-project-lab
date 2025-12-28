@@ -1,8 +1,6 @@
 import {
   AlertTriangleIcon,
-  Badge,
   BadgeCheckIcon,
-  Car,
   PartyPopper,
   UserCheckIcon,
   UserIcon,
@@ -13,7 +11,6 @@ import Link from "next/link";
 import * as React from "react";
 import { Avatar, AvatarFallback, AvatarImage } from "@radix-ui/react-avatar";
 import avatarImage from "@/images/smiling-young-man-illustration_1308-174669.avif";
-import Image from "next/image";
 
 export default function EmployeesStatus() {
   const employeesStatus = 100;

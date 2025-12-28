@@ -9,7 +9,7 @@ type Props = {
   href: string;
 };
 
-export default function MenuItem({children, href}: Props) {
+export default function MenuItem({children, href}: Readonly<Props>) {
   const pathName = usePathname();
   const isActive = pathName === href;
 
